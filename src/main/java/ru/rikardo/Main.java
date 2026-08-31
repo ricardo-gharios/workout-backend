@@ -1,0 +1,8 @@
+package ru.rikardo;
+
+public class Main {
+    public static void main(String[] args) {
+
+        System.out.println("Workout Backend started");
+    }
+}
