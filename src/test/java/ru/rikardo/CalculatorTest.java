@@ -49,4 +49,16 @@ class CalculatorTest {
 
         assertEquals("Division by zero", exception.getMessage());
     }
+
+    @ParameterizedTest
+    @CsvSource({
+            "2, 3, 6",
+            "-2, 3, -6",
+            "0, 5, 0"
+    })
+    void shouldMultiplyTwoNumbers(int first, int second, int expected) {
+        int result = calculator.multiply(first, second);
+
+        assertEquals(expected, result);
+    }
 }
